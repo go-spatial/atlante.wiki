@@ -1,4 +1,4 @@
-The shape files for the GID Grid Layers can be found at the (National Geospatial-intelligence agency website)[https://earth-info.nga.mil/GandG/update/index.php?action=home#tab_coord-data]
+The shape files for the GID Grid Layers can be found at the [National Geospatial-intelligence agency website](https://earth-info.nga.mil/GandG/update/index.php?action=home#tab_coord-data)
 
 To import the data into postgres run the following commands.
 
