@@ -7,4 +7,4 @@ To import the data into postgres run the following commands.
 2. enable postgis `psql -U postgres -d utm_grid -C "CREATE EXTENSION postgis;"`
 
 go into the directory where you download the data set and run the following ogr2ogr script:
-`ogr2ogr -skipfailures -f "PostgreSQL" PG:"port=5434 user=postgres dbname=utm_grid"  .`
+`ogr2ogr -update -append -nln mgrs_grids -nlt PROMOTE_TO_MULTI -f "PostgreSQL" PG:"port=5434 user=gdey dbname=utm_grid" MGRS_1km_11S_unprojected.shp`
